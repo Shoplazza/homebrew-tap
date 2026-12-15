@@ -11,7 +11,7 @@ class ShoplazzaCli < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/Shoplazza/shoplazza-cli/releases/download/v2.2.10/shoplazza-cli-2.2.10-darwin-amd64.tar.gz"
-      sha256 "5d83a4ac8396cb900ebd007023e5a2c97ae881fed2b286b6b6dc1bbc0b04027b"
+      sha256 "3b07a6fda3ee43af032738c7c7906c51887508cd4910d5336740c948feb710e1"
 
       define_method(:install) do
         bin.install "shoplazza"
@@ -19,7 +19,7 @@ class ShoplazzaCli < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/Shoplazza/shoplazza-cli/releases/download/v2.2.10/shoplazza-cli-2.2.10-darwin-arm64.tar.gz"
-      sha256 "c3838abe9da0a60e3fb86089888073dd12db89cd98e96616068a296e74b1443b"
+      sha256 "fece66dd49e7cb908bafe750a97158fcc28d0e1a91dabb2767c90ee27f2e4e83"
 
       define_method(:install) do
         bin.install "shoplazza"
@@ -30,14 +30,14 @@ class ShoplazzaCli < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/Shoplazza/shoplazza-cli/releases/download/v2.2.10/shoplazza-cli-2.2.10-linux-amd64.tar.gz"
-      sha256 "a3df9cd6a30d87b94b63985c8f3c33b4c00c014743b15152310ee2264455dc93"
+      sha256 "d25f865422d1f49557f8c4d339627081864ce5775a6fcbf2f1f5bfe97032fc8a"
       define_method(:install) do
         bin.install "shoplazza"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/Shoplazza/shoplazza-cli/releases/download/v2.2.10/shoplazza-cli-2.2.10-linux-arm64.tar.gz"
-      sha256 "7c6e35185d1b51f980d2b9401af1e77951d2dc6a9ae814f7e07a6b5a2d9e68fd"
+      sha256 "8f0bc4cf276c24ff8045e7ed3bbd9510b88ea509c691719c1b8506fee0f1e31a"
       define_method(:install) do
         bin.install "shoplazza"
       end
