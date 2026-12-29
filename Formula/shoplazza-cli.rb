@@ -5,21 +5,21 @@
 class ShoplazzaCli < Formula
   desc "The official CLI for Shoplazza Open Platform"
   homepage "https://github.com/Shoplazza/shoplazza-cli"
-  version "2.4.2"
+  version "2.4.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Shoplazza/shoplazza-cli/releases/download/v2.4.2/shoplazza-cli-2.4.2-darwin-amd64.tar.gz"
-      sha256 "d7ea61b4633579c14af8dd56a0abefc26ea615b5df7379f3030c78bb9313c484"
+      url "https://github.com/Shoplazza/shoplazza-cli/releases/download/v2.4.3/shoplazza-cli-2.4.3-darwin-amd64.tar.gz"
+      sha256 "a539c0f6e2915cc11420b9cf2884ef393ba0438b5eea1bd9209ee40f385d5d07"
 
       define_method(:install) do
         bin.install "shoplazza"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Shoplazza/shoplazza-cli/releases/download/v2.4.2/shoplazza-cli-2.4.2-darwin-arm64.tar.gz"
-      sha256 "113aefea98387ff09d2c25c705e2ba45c1911433b92326807c7f06b30055b221"
+      url "https://github.com/Shoplazza/shoplazza-cli/releases/download/v2.4.3/shoplazza-cli-2.4.3-darwin-arm64.tar.gz"
+      sha256 "754f873b6ae9e4c54fc8f458ac320681887651bc1784614a028f3479b01a5073"
 
       define_method(:install) do
         bin.install "shoplazza"
@@ -29,15 +29,15 @@ class ShoplazzaCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Shoplazza/shoplazza-cli/releases/download/v2.4.2/shoplazza-cli-2.4.2-linux-amd64.tar.gz"
-      sha256 "8b999dbe130247a5f0c5a6519bb88c893631340a8739269fbe784abcc65f7c75"
+      url "https://github.com/Shoplazza/shoplazza-cli/releases/download/v2.4.3/shoplazza-cli-2.4.3-linux-amd64.tar.gz"
+      sha256 "fce1ed327e3a67f9662a6424f02a087510e8db2ba01cc5f0f7b9dda16d45c13f"
       define_method(:install) do
         bin.install "shoplazza"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Shoplazza/shoplazza-cli/releases/download/v2.4.2/shoplazza-cli-2.4.2-linux-arm64.tar.gz"
-      sha256 "46c68f7e3bb6b884ec007d89f4f2da5d42e519e1986858f35b9864f0f972a650"
+      url "https://github.com/Shoplazza/shoplazza-cli/releases/download/v2.4.3/shoplazza-cli-2.4.3-linux-arm64.tar.gz"
+      sha256 "1cb7639cfb0ed542cf0269fc4f2954268f0c83c904f7af83de070cfce9a8572f"
       define_method(:install) do
         bin.install "shoplazza"
       end
